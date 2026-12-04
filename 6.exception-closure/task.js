@@ -1,4 +1,4 @@
-﻿function parseCount(a) {
+function parseCount(a) {
     const parse = Number.parseFloat(a);
     if (parse !== parse) {
         throw new Error("Невалидное значение");
